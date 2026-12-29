@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renteng - Edit Barang</title>
+</head>
+<body>
+    <header>
+        <h1> <a href="index.html"> <img src="media/renteng-icon.png" alt="" width="40"> Renteng </a> </h1>
+        <nav>
+            <ul>
+                <li> <a href="index.html"> Dashboard </a> </li>
+                <li> <a href="barang.html"> Barang </a> </li>
+                <li> <a href="stok-masuk"> Stok Masuk </a> </li>
+                <li> <a href="stok-keluar"> Stok Keluar </a> </li>
+                <li> <a href="supplier.html"> Supplier </a> </li>
+                <li> <a href="pelanggan.html"> Pelanggan </a> </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <a href="barang.html"> Kembali ke daftar barang </a>
+        <h2> Edit Barang </h2>
+    <section id="formeditbarang">
+        <form method="post" enctype="multipart/form-data">
+            <label for="kodebarang"> Kode Barang </label>
+            <input type="text" id="kodebarang" name="" readonly>
+            <br>
+            <label for="namabarang"> Nama Barang </label>
+            <input type="text" id="namabarang" name="">
+            <br>
+            <label for="kategori"> Kategori </label>
+            <input type="text" id="kategoribarang" name="kategoribarang">
+            <br>
+            <div class="listsatuan">
+            <label for="satuan"> Satuan </label>
+            <select id="satuan" name="satuan">
+            <option value=""> Pilih Satuan </option>
+            <option value="pcs"> pcs </option>
+            <option value="dus"> dus </option>
+            <option value="renteng"> renteng </option>
+            </select>
+        </div>
+            <label for="hargabeli"> Harga Beli </label>
+            <input type="number" name="hargabeli" id="hargabeli">
+            <br>
+            <label for="hargajual"> Harga Jual </label>
+            <input type="number" name="hargajual" id="hargajual">
+            <br>
+            <label for="stokawal"> Stok Awal </label>
+            <input type="text" name="stokawal" id="stokawal">
+            <br>
+            <label for="supplier"> Supplier </label>
+            <input type="text" name="supplier" id="supplier">
+            <br>
+            <label for="fotoproduk"> Foto </label>
+            <input type="file" name="fotoproduk" id="fotoproduk" accept="image/*">
+            <br>
+            <button type="submit"> Simpan Perubahan </button>
+            <a href="barang.html"> Batal </a>
+    </form>
+    </section>
+    <footer>
+    <p> &copy; Renteng 2026 · RolloPanda </p>
+</footer>
+        </body>
+</html>
