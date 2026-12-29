@@ -20,6 +20,7 @@
     </nav>
 </header>
     <main>
+        <h2> Input Stok Masuk </h2>
         <a href="detail-barang"> Kembali ke detail barang </a>
         <section id="formstokmasuk">
         <form method="post" enctype="multipart/form-data">
@@ -40,6 +41,7 @@
         <option value="renteng"> renteng </option>
         <option value="box"> box </option>
         </select>
+        </div>
         <br>
         <label for="hargabeli"> Harga Beli </label>
          <input type="number" name="hargabeli" id="hargabeli">
@@ -53,11 +55,21 @@
         <label for="supplier"> Supplier </label>
         <input type="text" name="supplier" id="supplier">
         <br>
+        <label for="tanggalmasuk"> Tanggal Masuk </label>
+        <input type="date" name="tanggalmasuk" id="tanggalmasuk" readonly>
+        <br>
         <label for="fotoproduk"> Foto </label>
-        <input type="file" namee="fotoproduk" id="fotoproduk" accept="image/*">
+        <input type="file" name="fotoproduk" id="fotoproduk" accept="image/*">
         <br>
         <button type="submit"> Simpan </button>
         <a href="stok-masuk.html"> Batal </a>
+    </form>
+</section>
+<section id="tabelriwayat">
+    <p> Riwayat Stok Masuk </p>
+    <table>
+        <thead>
+            <th> 
         
 </body>
 </html>
