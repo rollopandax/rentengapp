@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renteng - Stok Masuk</title>
+</head>
+<body>
+    <header>
+    <h1> <a href="index.html"> <img src="media/renteng-icon.png" alt="" width="40"> Renteng </a> </h1>
+    <nav>
+        <ul>  
+            <li> <a href="index.html"> Dashboard </a> </li>
+            <li> <a href="barang.html" aria-current="page"> Barang </a> </li>
+            <li> <a href="stok-masuk.html" > Stok Masuk </a> </li>
+            <li> <a href="stok-keluar.html"> Stok Keluar </a> </li>
+            <li> <a href="supplier.html"> Supplier </a> </li>
+            <li> <a href="pelanggan.html"> Pelanggan </a> </li>
+        </ul>
+    </nav>
+</header>
+    <main>
+        <a href="detail-barang"> Kembali ke detail barang </a>
+        <section id="formstokmasuk">
+        <form method="post" enctype="multipart/form-data">
+        <label for="kodebarang"> Kode Barang </label>
+        <input type="text" id="kodebarang" name="kodebarang" readonly>
+        <br>
+        <label for="namabarang"> Nama Barang </label>
+        <input type="text" id="namabarang" name="namabarang">
+        <br>
+        <label for="kategoribarang"> Kategori </label>
+        <input type="text" id="kategoribarang" name="kategoribarang">
+        <br>
+        <div class="listsatuan">
+        <label for="satuan"> Satuan </label>
+        <select id="satuan" name="satuan">
+        <option value=""> Pilih Satuan </option>
+        <option value="pcs"> pcs </option>
+        <option value="renteng"> renteng </option>
+        <option value="box"> box </option>
+        </select>
+        <br>
+        <label for="hargabeli"> Harga Beli </label>
+         <input type="number" name="hargabeli" id="hargabeli">
+        <br>
+        <label for="hargajual"> Harga Jual </label>
+        <input type="number" name="hargajual" id="hargajual">
+        <br>
+        <label for="jumlah"> Jumlah </label>
+        <input type="number" name="jumlah" id="jumlah">
+        <br>
+        <label for="supplier"> Supplier </label>
+        <input type="text" name="supplier" id="supplier">
+        <br>
+        <label for="fotoproduk"> Foto </label>
+        <input type="file" namee="fotoproduk" id="fotoproduk" accept="image/*">
+        <br>
+        <button type="submit"> Simpan </button>
+        <a href="stok-masuk.html"> Batal </a>
+        
+</body>
+</html>
